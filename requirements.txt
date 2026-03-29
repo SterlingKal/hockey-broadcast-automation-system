@@ -1,0 +1,6 @@
+xlwings
+requests-html
+pyppeteer
+lxml
+lxml_html_clean
+tk

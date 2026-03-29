@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environment
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Excel temp files
+~$*.xlsm
+~$*.xlsx
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Pyppeteer / browser downloads (if used)
+.local-chromium/
+
+# Misc
+*.swp

@@ -1,0 +1,158 @@
+{
+  "Cullen Dorcas": {
+    "number": 7,
+    "photo": "GT/dorcas.png",
+    "goals": 6,
+    "assists": 22
+  },
+  "Eric Soltau": {
+    "number": 8,
+    "photo": "GT/soltau.png",
+    "goals": 1,
+    "assists": 1
+  },
+  "AJ Degliumberto": {
+    "number": 10,
+    "photo": "GT/degliumberto.png",
+    "goals": 6,
+    "assists": 5
+  },
+  "Ethan Mazor": {
+    "number": 11,
+    "photo": "GT/mazor.png",
+    "goals": 0,
+    "assists": 0
+  },
+  "Colin Chambless": {
+    "number": 12,
+    "photo": "GT/chambless.png",
+    "goals": 3,
+    "assists": 2
+  },
+  "Keegan Goodell": {
+    "number": 13,
+    "photo": "GT/goodell.png",
+    "goals": 2,
+    "assists": 3
+  },
+  "Pranay Prasanna": {
+    "number": 14,
+    "photo": "GT/prasanna.png",
+    "goals": 4,
+    "assists": 3
+  },
+  "Rowan Aggarwal": {
+    "number": 15,
+    "photo": "GT/aggarwal.png",
+    "goals": 2,
+    "assists": 2
+  },
+  "Tamoghna Kommaraju": {
+    "number": 16,
+    "photo": "GT/kommaraju.png",
+    "goals": 1,
+    "assists": 0
+  },
+  "Matthew Shayne": {
+    "number": 17,
+    "photo": "GT/shayne.png",
+    "goals": 1,
+    "assists": 1
+  },
+  "Zach Keschner": {
+    "number": 18,
+    "photo": "GT/keschner.png",
+    "goals": 4,
+    "assists": 13
+  },
+  "Levi Miller": {
+    "number": 19,
+    "photo": "GT/miller.png",
+    "goals": 7,
+    "assists": 7
+  },
+  "Greg Steckel": {
+    "number": 20,
+    "photo": "GT/steckel.png",
+    "goals": 8,
+    "assists": 1
+  },
+  "Joshua Li": {
+    "number": 21,
+    "photo": "GT/li.png",
+    "goals": 2,
+    "assists": 10
+  },
+  "Ethan Molnar": {
+    "number": 22,
+    "photo": "GT/molnar.png",
+    "goals": 10,
+    "assists": 3
+  },
+  "Maclain Boyd": {
+    "number": 23,
+    "photo": "GT/boyd.png",
+    "goals": 4,
+    "assists": 7
+  },
+  "Jack Gawlik": {
+    "number": 25,
+    "photo": "GT/gawlik.png",
+    "goals": 14,
+    "assists": 12
+  },
+  "Justin Yu": {
+    "number": 26,
+    "photo": "GT/yu.png",
+    "goals": 2,
+    "assists": 1
+  },
+  "Sean Connelly": {
+    "number": 27,
+    "photo": "GT/connelly.png",
+    "goals": 4,
+    "assists": 6
+  },
+  "Andy Hildrum": {
+    "number": 28,
+    "photo": "GT/hildrum.png",
+    "goals": 0,
+    "assists": 4
+  },
+  "Daniel Xu": {
+    "number": 29,
+    "photo": "GT/xu.png",
+    "goals": 0,
+    "assists": 0
+  },
+  "Andrew Zhang": {
+    "number": 42,
+    "photo": "GT/zhang.png",
+    "goals": 2,
+    "assists": 3
+  },
+  "Brayden King": {
+    "number": 44,
+    "photo": "GT/king.png",
+    "goals": 1,
+    "assists": 4
+  },
+  "Eli Rubin": {
+    "number": 45,
+    "photo": "GT/rubin.png",
+    "goals": 0,
+    "assists": 0
+  },
+  "Sawyer Howe": {
+    "number": 87,
+    "photo": "GT/howe.png",
+    "goals": 19,
+    "assists": 8
+  },
+  "Aidan Roy": {
+    "number": 88,
+    "photo": "GT/roy.png",
+    "goals": 0,
+    "assists": 2
+  }
+}
